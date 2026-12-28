@@ -14,7 +14,7 @@ SRC_URI="https://invent.kde.org/utilities/kwi/-/archive/v${PV}/${PN}-v${PV}.tar.
 
 LICENSE="GPL-2"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="amd64"
 
 DEPEND="
 	>=dev-libs/kirigami-addons-1.11
