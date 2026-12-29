@@ -136,6 +136,7 @@ RDEPEND="
 		)
 		media-gfx/gimp
 		kde-apps/kruler
+		kde-apps/kwi
 		net-analyzer/wireshark
 		dev-debug/apitrace
 		x11-apps/xhost

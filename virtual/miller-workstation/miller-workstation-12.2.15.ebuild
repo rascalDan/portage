@@ -58,7 +58,7 @@ RDEPEND="
 	kde-apps/okular
 	kde-apps/gwenview
 	kde-apps/dolphin
-	kde-apps/konsole
+	kde-apps/kwi
 	kde-plasma/plasma-meta
 	media-gfx/geeqie
 	kde-apps/ark
