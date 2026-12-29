@@ -56,6 +56,7 @@ RDEPEND="
 		media-libs/assimp
 		x11-apps/rgb
 	)
+	|| ( dev-util/opencode dev-util/opencode-bin )
 	dev-util/cproto
 	dev-util/ctags
 	dev-db/pgFormatter
