@@ -1,0 +1,19 @@
+[Unit]
+Description=VRAM Swap via NBD (CUDA memcpy backend)
+# Start after the display manager so the GUI initialises the NVIDIA GPU (PRIME
+# offload) and claims its VRAM first. Grabbing VRAM before that on a cold boot can
+# starve Xorg and crash it, leaving a blinking cursor. (Ignored if no display-manager.)
+After=systemd-modules-load.service nvidia-persistenced.service display-manager.service
+Wants=nvidia-persistenced.service
+ConditionPathExists=!/run/nbd-vram.sock
+
+[Service]
+Type=notify
+NotifyAccess=main
+EnvironmentFile=/etc/nbd-vram.conf
+
+ExecStart=/usr/bin/nbd-vram
+ExecStartPost=/usr/bin/nbd-client -p -s -u /run/nbd-vram.sock ${NBD_DEVICE}
+
+ExecStop=-swapoff ${NBD_DEVICE}
+ExecStop=/usr/bin/nbd-client -d ${NBD_DEVICE}
