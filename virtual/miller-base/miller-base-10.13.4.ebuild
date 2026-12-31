@@ -11,6 +11,7 @@ video_cards_nvidia video_cards_nouveau firmware ischroot ldap"
 RDEPEND="
 	app-misc/simplify
 	|| ( app-arch/hardlink sys-apps/util-linux[hardlink] )
+	app-misc/rdfind
 	sys-process/htop
 	sys-process/time
 	sys-apps/less
