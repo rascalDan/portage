@@ -80,7 +80,7 @@ RDEPEND="
 		dev-util/cppcheck
 		llvm-core/clang[static-analyzer]
 		net-proxy/haproxy-load-daemon
-		sys-devel/gcc:15
+		sys-devel/gcc:16
 		sys-devel/mold
 		dev-util/bloaty
 		dev-util/include-what-you-use

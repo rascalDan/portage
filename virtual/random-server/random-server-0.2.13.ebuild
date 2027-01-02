@@ -13,7 +13,7 @@ RDEPEND="
 	=net-misc/unison-2.53*
 	sys-devel/distcc
 	sys-devel/gcc:12[cxx]
-	sys-devel/gcc:15[cxx]
+	sys-devel/gcc:16[cxx]
 	llvm-core/clang:21
 	llvm-core/clang:22
 	net-dns/bind
